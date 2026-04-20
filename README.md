@@ -1,1 +1,1 @@
-# mihams-js-assignment
+# Four Javascript mini-peojects
